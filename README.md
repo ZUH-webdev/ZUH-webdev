@@ -19,9 +19,6 @@
   <img src="./assets/metrics.svg" width="100%" alt="Top Rated on Upwork. 100% Job Success Score. 4 years building web products, from 2022 to today. Clients in 3 regions: Africa, the US and MENA." />
 </p>
 
-<p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About: Founders hire me to turn an AI-powered SaaS idea into a product that works: secure sign-in, a clean database, real payments, and AI features built into the product instead of bolted on. I’m a full stack software engineer building with Next.js, TypeScript and Supabase. Based in Bahawalpur, Pakistan. Clients in Africa, the US and MENA. 4 years of experience. Top Rated on Upwork with 100% Job Success. Studying a BS in Software Engineering. Building in public on LinkedIn and YouTube." />
-</p>
 
 <p align="center">
   <img src="./assets/build.svg" width="100%" alt="What I build: SaaS products, AI features, sign-in and security with Supabase Auth and Row Level Security, PostgreSQL and Node.js backends, Stripe and Paystack payments, Next.js frontends, websites and landing pages, integrations, and work on existing Next.js + Supabase apps." />
@@ -86,6 +83,4 @@
   <a href="https://www.linkedin.com/in/zain-ul-hassan-dev/"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Zain ul Hassan, full stack developer for AI SaaS, Bahawalpur, Pakistan" />
-</p>
+
