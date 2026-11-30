@@ -16,13 +16,15 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,supabase,postgres,vercel&theme=light" alt="Next.js, React, TypeScript, Tailwind CSS, Node.js, Supabase, PostgreSQL, Vercel" />
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack. Frontend: React, Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, React Query. Backend: Node.js, Supabase, PostgreSQL, Supabase Auth, Row Level Security, Edge Functions, REST APIs. AI: OpenAI API, Claude API. Payments: Stripe, Paystack. Messaging: Twilio SMS. Deployment: Vercel, Netlify, CI/CD, Git, GitHub." />
 </p>
 
+<!-- Projects hidden for now. Remove this comment wrapper to show them again.
 <p align="center">
   <a href="https://leadsmind.io"><img src="./assets/project-lena.svg" width="49%" alt="Lena AI: an AI assistant inside the LeadsMind CRM that finds cold leads and drafts follow-ups." /></a>
   <a href="https://velocity-ai.site"><img src="./assets/project-velocity.svg" width="49%" alt="Velocity: turns missed calls into booked appointments for local businesses." /></a>
 </p>
+-->
 
 <p align="center">
   <img src="./assets/process.svg" width="100%" alt="How I work: 1. Scope first, a clear plan and price before any code. 2. Build in your repo, you own the code from day one. 3. Stay in the loop, regular updates and fast replies." />
