@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack. Frontend: React, Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, React Query. Backend: Node.js, Supabase, PostgreSQL, Supabase Auth, Row Level Security, Edge Functions, REST APIs. AI: OpenAI API, Claude API. Payments: Stripe, Paystack. Messaging: Twilio SMS. Deployment: Vercel, Netlify, CI/CD, Git, GitHub." />
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack, shown as an animated orbit. Frontend: React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, React Query. Backend: Node.js, Supabase, PostgreSQL, Supabase Auth, Row Level Security, Edge Functions, REST APIs. AI: OpenAI API, Claude API. Payments: Stripe, Paystack. Messaging: Twilio SMS. Deployment: Vercel, Netlify, CI/CD, Git, GitHub." />
 </p>
 
 <!-- Projects hidden for now. Remove this comment wrapper to show them again.
